@@ -383,6 +383,8 @@ linalg.difference
 
 `LinAlg` 提供了通过具名操作的一个小子集：`linalg.fill, linalg.dot, linalg.matmul, linalg.conv`。这些具名操作导向 `linalg.generic` 操作。其他常用具名操作如 `linalg.reduce`、`linalg.broadcast` 见 [[linalg Dialect]]。
 
+在较新的 Linalg 操作形式中，category op 位于 `linalg.generic` 与 named op 之间，适合统一表达和变换一类计算；详见 [[(Concepts) linalg Category Ops|Linalg Category Ops]]。
+
 正在开发：声明式机制来自动生成具名操作。通过描述通用操作结构的组合来通过 `Tablegen` 自动生成具名操作。
 
 ## 4.5 Named Payload Ops Specification 具名操作规范
